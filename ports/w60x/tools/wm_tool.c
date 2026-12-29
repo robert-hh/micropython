@@ -3610,7 +3610,7 @@ static int wm_tool_pack_fls_aut(const char *bin_file, const char *fls_file) {
     fpbin = fopen(bin_file, "rb");
     if (NULL == fpbin) {
         wm_tool_printf("open bin file error [%s].\r\n", bin_file);
-        fclose(fpbin);
+        // fclose(fpbin);
         return -4;
     }
     fseek(fpbin, 0, SEEK_END);
